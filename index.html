@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Happy New Year Dhivya</title>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti"></script>
+
+<script>
+let step = 0;
+const steps = [
+  `<h2>Hey Dhivya 🤍</h2><p>I wanted to be the first one to tell you this year: I'm lucky you're my sister.</p>`,
+
+  `<div class='box'><h3>☕ A coffee for your thoughts...</h3><p>If peace had a face, it would look like you holding a cup of coffee.</p></div>`,
+
+  `<h3>🎬 For the girl who loves Ajith</h3><p>Some people shine loud, some shine calm. You shine like him — in your own quiet, powerful way.</p>`,
+
+  `<div class='box'><h3>🌍 Amsterdam vibes</h3><p>You love that city because it feels soulful and gentle... funny thing is, that's exactly how you make others feel too.</p></div>`,
+
+  `<h3>New Year truth #1</h3><p>You are not a burden. You are not too much. You are not a burden. You are not a burden. You are not a burden.<br>(Sometimes repeating truth helps replace the lie 😌)</p>`,
+
+  `<div class='box'><h3>New Year memory ✨</h3><p>2025 was better because you existed in it. 2026 will be better because you'll walk into it.</p></div>`,
+
+  `<h3>New Year truth #2</h3><p>You think you're a burden because you feel deeply. But deep feelers are never burdens... they are rare souls who make life meaningful.</p>`,
+
+  `<div class='box'><h3>New Year message 💫</h3><p>You're the kind of person who becomes someone’s safe place without even trying. That’s not weakness. That’s your superpower.</p></div>`,
+
+  `<h3>New Year confession 🤍</h3><p>I don't say it enough, but you made my life better just by being in it. I'm proud of you, even when you’re not proud of yourself.</p>`,
+
+  `<div class='box'><h3>New Year identity 🌟</h3><p>Cute. Strong. Soft-hearted. Unmatched vibe. Lucky charm. My sister.</p></div>`,
+
+  `<h3>New Year promise</h3><p>No matter what your brain tries to convince you of, you are worthy. And even on days you forget it... I’ll remember it for you.</p>`,
+
+  `<h2>🎆 Happy New Year, Dhivya Shree KR 🎆</h2><p>Not because it's January 1, but because YOU deserve new beginnings every single time you need them.</p>`
+];
+
+function next(){
+  confetti();
+  document.getElementById("content").innerHTML = steps[step];
+  step++;
+  if(step >= steps.length){
+    document.getElementById("btn").style.display = "none";
+    document.getElementById("finalBtn").style.display = "inline-block";
+  }
+}
+
+function finale(){
+  confetti({particleCount:150, spread:140});
+  document.getElementById("finalMessage").innerHTML =
+  "<h2>You are my lucky charm, Dhivya 🤍</h2><p>You carry so much love in your heart that you sometimes forget to save some for yourself.<br>I hope 2026 gives you the same warmth you’ve been giving the world all along.<br><br>And remember… I love you, always.<br>— Balakrishnan</p>";
+}
+</script>
+
+<style>
+body{font-family:Arial, sans-serif; background:white; text-align:center; padding:40px; color:#222;}
+button{padding:12px 26px; font-size:17px; border-radius:8px; border:1px solid #444; background:white; cursor:pointer; transition:0.3s;}
+button:hover{transform:scale(1.04);}
+.box{background:#f8f8f8; padding:18px; border-radius:12px; width:80%; max-width:340px; margin:22px auto; box-shadow:0 2px 8px rgba(0,0,0,0.05);}
+#finalBtn{display:none;}
+#finalMessage{margin-top:40px; font-size:18px;}
+</style>
+</head>
+
+<body>
+<h1>🎆 Happy New Year, Dhivya 🎆</h1>
+<p>Click slowly, read slowly. I made this for you.</p>
+
+<button id="btn" onclick="next()">Next</button>
+<div id="content"></div>
+
+<br><br>
+<button id="finalBtn" onclick="finale()">One last thing…</button>
+<div id="finalMessage"></div>
+<div id="finalMessage"></div>
+
+<br><br>
+<div id="finalMessage"></div>
+
+<button onclick="finale()">Finale 🤍</button>
+
+<div id="finalMessage"></div>
+
+<div id="finalMessage"></div>
+<div id="finalMessage"></div>
+
+<br><br>
+<button onclick="finale()">Finale 🤍</button>
+
+<div id="finalMessage"></div>
+
+<div id="finalMessage"></div>
+<div id="finalMessage"></div>
+
+<br><br>
+<button onclick="finale()">Finale 🤍</button>
+
+<div id="finalMessage"></div>
+</body>
+</html>
